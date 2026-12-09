@@ -572,7 +572,7 @@ except ValueError:
 
 Code quality is evaluated based on correctness, readability, maintainability, error handling, reusability and testing support.
 
-# 14. Result
+## 14. Result
 
 Thus, Python, C and Java programs for the Smart Irrigation System were generated using ChatGPT, Google Gemini and Claude AI with the Persona Prompting Technique. The generated programs were examined, bugs were identified, code was optimised, time and space complexity were analysed, and unit test cases were prepared.
 
